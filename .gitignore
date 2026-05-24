@@ -1,0 +1,30 @@
+# Environment files
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/__pycache__/
+backend/**/__pycache__/
+
+# Node
+customer-ui/node_modules/
+agent-ui/node_modules/
+customer-ui/dist/
+agent-ui/dist/
+
+# Docker
+*.log
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+customer-ui/.env
+agent-ui/.env
